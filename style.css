@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(./img.jpg);
+    background-position: center;
+    background-size: cover;
+}
+form{
+    background: transparent;
+    width: 500px;
+    border-radius: 20px;
+    padding: 30px 40px;
+    border: 1px solid white;
+    backdrop-filter: blur(10px);
+}
+form h1{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    margin: 30px 0;
+}
+.user{
+    height: 50px;
+    width: 100%;
+    margin: 20px 0;
+    position: relative;
+}
+.user input{
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: 50px;
+    background-color: transparent;
+    border: 1px solid white;
+    padding: 20px;
+    outline: none;
+}
+.user input::placeholder{
+    color: rgb(196, 196, 196);
+    font-size: 16px;
+    font-weight: 400;
+}
+.user i{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 18px;
+}
+.remember{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: white;
+    margin: -7px 0 10px;
+}
+.remember label input{
+    accent-color: white;
+    margin-right: 7px;
+}
+.remember a{
+    text-decoration: none;
+    color: white;
+}
+.remember a:hover{
+    text-decoration: underline;
+}
+.btn{
+    background-color: green;
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 20px;
+    color:black;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    background-color: white;
+    margin: 15px 0;
+    cursor: pointer;
+}
+.register{
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0 10px 0;
+}
+.register a{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.register a:hover{
+    text-decoration: underline;
+}
